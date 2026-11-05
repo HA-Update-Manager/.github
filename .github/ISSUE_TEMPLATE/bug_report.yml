@@ -36,6 +36,13 @@ body:
     validations:
       required: false
   - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: A screenshot of what you're seeing, especially for anything about the panel, card, or dialog UI.
+    validations:
+      required: false
+  - type: textarea
     id: logs
     attributes:
       label: Relevant logs
