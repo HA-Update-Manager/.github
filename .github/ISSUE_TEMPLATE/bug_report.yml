@@ -43,15 +43,6 @@ body:
     validations:
       required: false
   - type: textarea
-    id: settings-export
-    attributes:
-      label: Settings export (ha-update-manager only)
-      description: >
-        If this is about Update Manager (ha-update-manager) specifically: press "Copy settings" in its own Settings page footer (available since v0.18) and paste the result here. Gives a complete picture of your configuration without a round of follow-up questions. Leave blank for community-votes, or anything else this doesn't apply to.
-      render: json
-    validations:
-      required: false
-  - type: textarea
     id: logs
     attributes:
       label: Relevant logs
